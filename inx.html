@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Airline</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+  <div class="container">
+    <div class="logo-box">
+      <img src="logo.png.png" alt="logo">
+      <span class="brand-text">Moon Airline ✈️</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Contact Us</a>
+      <a href="#">About us</a>
+      <a href="#">Help</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container hero">
+  <img src="moon.jpg.jpg" alt="moon">
+</div>
+
+
+<div class="container">
+  <form id="bookingForm">
+
+    <div class="row">
+      <div class="col-left">
+
+        <div class="card">
+          <h4>Select Destination</h4>
+          <select id="country">
+            <option selected disabled>Choose Country</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>Saudi Arabia</option>
+            <option>Turkey</option>
+            <option>Iran</option>
+          </select>
+          <p id="priceText"></p>
+        </div>
+
+        <div class="card" id="passengerInfo" style="pointer-events:none;opacity:.5;">
+          <h4>Passenger Information</h4>
+          <input id="fullName" placeholder="Full Name">
+          <input id="passportNumber" placeholder="Passport Number">
+          <input id="email" type="email" placeholder="Email Address">
+          <input id="dob" type="date">
+          <select id="gender">
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+          <input id="issuingCountry" placeholder="Issuing Country">
+          <input id="expiryDate" type="date">
+        </div>
+
+      </div>
+      
+      <div class="col-right">
+
+        <div class="card" id="paymentInfo" style="pointer-events:none;opacity:.5;">
+          <h4>Payment</h4>
+          <input id="cardName" placeholder="Name on Card">
+          <input id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+          <small id="cardCounter">0 / 16 digits</small>
+
+          <div class="card-row">
+            <input id="expiryMonth" placeholder="MM">
+            <input id="expiryYear" placeholder="YY">
+            <input id="cvv" placeholder="CVV">
+          </div>
+        </div>
+
+        <div class="confirm-box">
+          <button type="submit" class="confirm-btn">Confirm Payment</button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </form>
+</div>
+
+<script src="scriopt.js"></script>
+</body>
+</html>
